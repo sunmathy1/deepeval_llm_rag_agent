@@ -1,0 +1,9 @@
+deepeval
+openai
+langchain
+faiss-cpu
+chromadb
+fastapi
+uvicorn
+langchain-community 
+langchain-openai
